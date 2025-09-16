@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greg Rivera's Finest Renders - Architectural Visualisations</title>
+    <meta name="description" content="Professional architectural renders and visualisations by Greg Rivera. Creating stunning photorealistic renderings for architects and developers.">
+    <meta name="keywords" content="architectural rendering, 3D visualization, architectural visualization, photorealistic renders">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Greg Rivera's Finest Renders">
+    <meta property="og:description" content="Professional architectural renders and visualisations">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gregrivera.com">
+    <meta property="og:image" content="https://gregrivera.com/images/og-image.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Preload fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo"><img src="images/logo.png" alt="Greg Rivera Logo"></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-logo-container">
+            <img src="images/logo.png" alt="Greg Rivera Logo" class="hero-logo-image">
+        </div>
+        <h1 class="hero-logo">Greg Rivera's Finest Renders</h1>
+        <p class="hero-tagline">Architectural Renders & Visualisations</p>
+        <a href="#work" class="cta-button">View Portfolio</a>
+    </section>
+
+    <!-- Featured Work -->
+    <section id="featured" class="featured">
+        <h2 class="section-title fade-in">Featured Work</h2>
+        <div class="featured-grid">
+            <div class="featured-item fade-in">
+                <img src="images/modern_residence.jpg" loading="lazy">
+                <div class="featured-overlay">
+                    <h3 class="featured-title">Modern Residence</h3>
+                    <p class="featured-desc">Contemporary family home with clean lines and sustainable design</p>
+                </div>
+            </div>
+            <div class="featured-item fade-in">
+                <img src="images/modern_complex.jpg" alt="Commercial Complex" loading="lazy">
+                <div class="featured-overlay">
+                    <h3 class="featured-title">Commercial Complex</h3>
+                    <p class="featured-desc">Mixed-use development with retail and office spaces</p>
+                </div>
+            </div>
+            <div class="featured-item fade-in">
+                <img src="images/cultural.jpg" alt="Cultural Center" loading="lazy">
+                <div class="featured-overlay">
+                    <h3 class="featured-title">Cultural Center</h3>
+                    <p class="featured-desc">Community arts and performance venue with innovative acoustics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Showcase -->
+    <section id="work" class="portfolio-showcase">
+        <div class="portfolio-container">
+            <h2 class="section-title fade-in">Project Gallery</h2>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Residential">Residential</button>
+                <button class="filter-btn" data-category="Cultural">Cultural</button>
+                <button class="filter-btn" data-category="Commercial">Commercial</button>
+                <button class="filter-btn" data-category="Hospitality">Hospitality</button>
+            </div>
+            <div class="portfolio-masonry">
+                <div class="portfolio-item fade-in" data-category="Residential">
+                    <span class="category-tag">Residential</span>
+                    <img src="images/modern_residence.jpg" alt="Modern Residence" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Modern Residence</h3>
+                        <p>Contemporary family home with clean lines and sustainable design</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" data-category="Cultural">
+                    <span class="category-tag">Cultural</span>
+                    <img src="images/cultural.jpg" alt="Cultural Center" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Cultural Center</h3>
+                        <p>Community hub celebrating local arts and heritage</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" data-category="Commercial">
+                    <span class="category-tag">Commercial</span>
+                    <img src="images/modern_complex.jpg" alt="Urban Complex" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Urban Complex</h3>
+                        <p>Mixed-use development integrating retail and residential spaces</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" data-category="Residential">
+                    <span class="category-tag">Residential</span>
+                    <img src="images/Hero.jpg" alt="Luxury Villa Estate" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Luxury Villa Estate</h3>
+                        <p>High-end residential project with panoramic views</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" data-category="Commercial">
+                    <span class="category-tag">Commercial</span>
+                    <img src="images/modern_residence.jpg" alt="Corporate Headquarters" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Corporate Headquarters</h3>
+                        <p>Innovative office design promoting collaboration and wellness</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" data-category="Hospitality">
+                    <span class="category-tag">Hospitality</span>
+                    <img src="images/cultural.jpg" alt="Boutique Hotel" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Boutique Hotel</h3>
+                        <p>Intimate hospitality experience with local character</p>
+                        <a href="#" class="view-project">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <h2 class="section-title fade-in">Process</h2>
+        <div class="process-grid">
+            <div class="process-step fade-in">
+                <div class="process-number">01</div>
+                <h3>Concept</h3>
+                <p>Understanding your vision and translating architectural drawings into 3D concepts</p>
+            </div>
+            <div class="process-step fade-in">
+                <div class="process-number">02</div>
+                <h3>Modelling</h3>
+                <p>Creating detailed 3D models with precise geometry and accurate proportions</p>
+            </div>
+            <div class="process-step fade-in">
+                <div class="process-number">03</div>
+                <h3>Lighting</h3>
+                <p>Setting up realistic lighting scenarios to showcase your design's atmosphere</p>
+            </div>
+            <div class="process-step fade-in">
+                <div class="process-number">04</div>
+                <h3>Post-Production</h3>
+                <p>Final touches and refinements to deliver photorealistic visualisations</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2 class="section-title fade-in">About Greg</h2>
+            <div class="about-content fade-in">
+                <div class="about-image">
+                    <img src="images/Greg.jpg" alt="Greg Rivera" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <p>With over a decade of experience in architectural visualization, I specialize in creating photorealistic renders that bring architectural dreams to life. My passion lies in the intersection of technology and design, where precision meets artistry.</p>
+                    <p>I work closely with architects, developers, and design firms to create compelling visual narratives that help communicate design intent and secure project approvals.</p>
+                </div>
+            </div>
+            <a href="#" class="cv-button fade-in">Download CV</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title fade-in">Let's Work Together</h2>
+        <form class="contact-form fade-in">
+            <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="submit-button">Send Message</button>
+            <div class="form-success">Thank you! Your message has been sent successfully.</div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Email">✉️</a>
+        </div>
+        <p class="footer-text">&copy; 2025 Greg Rivera's Finest Renders. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for portfolio images -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
